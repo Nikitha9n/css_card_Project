@@ -1,0 +1,36 @@
+ .card{
+    border:2px solid black;
+    height:auto;
+    width:300px;
+    box-shadow:0rem 0.3rem 0.5rem black;
+    border-radius:1rem;
+    display:inline-block;
+    margin:1.5rem;
+    transition:2sec ease-in 1s;
+}
+.card:hover{
+    box-shadow: 0.3rem 0.5rem 0.8rem rgb(207, 207, 247);
+}
+img{
+   
+    width:100%;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+.desc{
+    padding:1rem;
+}
+h1{
+    text-align: center;
+    text-decoration:blue overline;
+}
+.full{
+   
+    width:auto;
+    height:auto;
+    padding:1rem;
+  
+   transform:translateX(5rem)
+} 
+
+
